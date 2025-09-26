@@ -21,38 +21,35 @@ This project uses *classification, regression, and clustering models* to analyze
 ---
 
 ## 📂 Project Structure
-
-Clickstream-Customer-Conversion/ │ ├── src/                # Source code │   ├── models/        # Pre-trained model files │   └── ...            # Prediction scripts │ ├── models/            # Saved model pipelines ├── requirements.txt   # Python dependencies ├── README.md          # Project documentation ├── .gitignore         # Files to ignore in git ├── app.py             # Streamlit app └── data/              # Example datasets
-
+Clickstream-Customer-Conversion/
+│
+├── src/ # Source code
+│ ├── models/ # Pre-trained model files
+│ └── ... # Prediction scripts
+│
+├── models/ # Saved model pipelines
+├── requirements.txt # Python dependencies
+├── README.md # Project documentation
+├── .gitignore # Files to ignore in git
+├── app.py # Streamlit app
+└── data/ # Example datasets
 ---
 
 ## 💻 Installation & Usage
 
 1. Clone the repository:
-```bash
 git clone <https://github.com/yash-006/Clickstream-Customer-Conversion.git>
 
 2. Navigate into the project folder:
-
-
-
 cd Clickstream-Customer-Conversion
 
 3. Install dependencies:
-
-
-
 pip install -r requirements.txt
 
 4. Run the Streamlit app:
-
-
-
 streamlit run app.py
 
 5. Upload your dataset and explore predictions in the dashboard.
-
-
 
 
 ---
@@ -60,22 +57,12 @@ streamlit run app.py
 🛠 Technologies Used
 
 Python
-
 Streamlit
-
 Pandas, NumPy
-
 scikit-learn
-
 Joblib
-
-
 
 ---
 
 👨‍💻 Authors
-
 Yash Srivastava — Developer
-
-
----
